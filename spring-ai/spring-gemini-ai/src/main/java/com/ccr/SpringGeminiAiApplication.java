@@ -1,13 +1,13 @@
-package com.ccr.spring_gemini_ai;
+package com.ccr;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class Application {
+public class SpringGeminiAiApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(Application.class, args);
+		SpringApplication.run(SpringGeminiAiApplication.class, args);
 	}
 
 }

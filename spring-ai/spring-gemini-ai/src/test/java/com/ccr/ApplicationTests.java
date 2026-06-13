@@ -1,4 +1,4 @@
-package com.ccr.spring_gemini_ai;
+package com.ccr;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
